@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            list-style-type: none;
+        }
+         ul li{
+            display: inline-block;
+            padding:10px;
+            
+        }
+         ul li:hover{ 
+    
+                background-color:green;
+                color: black
+        }
+        .down{
+            display: none;
+        }
+        ul li:hover .down{
+             display: block;
+             position: absolute;
+             margin-left: -0.27cm;
+             margin-top: 0.27cm;
+         }
+         .down ul li{
+            display: block;
+         }
+         .down ul{
+            margin:0;
+            padding:0;
+         }
+
+    </style>
+</head>
+<body>
+    <ul>
+        <li>courses 
+            <div class="down">
+                <ul>
+                    <li>python fullstack</li>
+                    <li>java fullstack</li>
+                    <li>data analytic</li>
+                    <li>embedded system</li>
+                </ul>
+            </div>
+        </li>
+        <li>collages
+        <div class="down">
+            <ul>
+            <li>audisankara</li>
+            <li>narayana</li>
+            <li>sri chaitanya</li>
+            <li>pbvr vits</li>
+            </ul>
+
+        </div>
+        <li>GATE
+        <div class="down">
+            <ul>
+                <li>gate cs</li>
+                <li>gate es</li>
+                <li>gate iso</li>
+                <li>gate re</li>
+
+            </ul>
+        </div>
+        <li>Apps
+            <div class="down">
+                <ul>
+                    <li>instagram</li>
+                    <li>you tubr</li>
+                    <li>whatsapp</li>
+                    <li>goggle</li>
+                </ul>
+            </div>
+    </ul>
+</body>
+    
+</body>
+</html>
